@@ -1,0 +1,144 @@
+THE GRADIENT — TIMED VOICE-OVER SCRIPT
+
+Use each time range as the placement cue on the 4:57.4 master video timeline. The text after SPEAK is narration. PAUSE and HOLD entries are silent. These timestamps are editing cues; a text-to-speech service may not automatically synchronize audio to them. Generate the lines or scene sections separately, then place them at the listed times in your video editor.
+
+SCENE 1 — THE QUESTION
+
+00:00.0–00:08.0 | SPEAK
+Imagine a smooth landscape. Two coordinates, x and y, tell us where we are.
+
+00:08.0–00:14.8 | SPEAK
+The grid rises into a bowl. A point travels across it, changing height.
+
+00:14.8–00:25.2 | SPEAK
+At P, we compare four equal steps. Their rates are two, four, and plus or minus four point four seven. Which way climbs fastest?
+
+00:25.2–00:34.4 | SILENT TITLE PAUSE
+Let the landscape fade, hold the blank pause, then reveal GRADIENT and the subtitle. No narration over the title.
+
+SCENE 2 — A FUNCTION BECOMES A WORLD
+
+00:34.4–00:38.0 | SPEAK
+The flat grid is the input plane.
+
+00:38.0–00:47.2 | SPEAK
+The rule is f of x and y equals x squared plus two y squared. Each pair gives one height, z.
+
+00:47.2–00:50.6 | SPEAK
+The colored points rise to their matching heights.
+
+00:50.6–01:00.1 | SPEAK
+Now follow one input as it travels. The vertical guide keeps its location connected to the height on the surface.
+
+01:00.1–01:10.4 | SPEAK
+We focus on P, the point one, one. Its height is three. We’ll use it to compare rates of change.
+
+01:10.4–01:14.1 | PAUSE
+Hold on P and its height label.
+
+SCENE 3 — PARTIAL DERIVATIVES THROUGH SLICES
+
+01:14.1–01:20.0 | SPEAK
+To measure change in x, hold y at one.
+
+01:20.0–01:27.8 | SPEAK
+The slice is x squared plus two. The moving point traces the curve.
+
+01:27.8–01:34.3 | SPEAK
+Rise over run gives the secant slope. As the points come together, the secant becomes the tangent.
+
+01:34.3–01:39.2 | SPEAK
+At P, the x slope is two. Now switch slices.
+
+01:39.2–01:43.8 | SPEAK
+Hold x at one and let y vary.
+
+01:43.8–01:52.5 | SPEAK
+The curve is one plus two y squared. Its secant closes onto the tangent, whose slope at P is four.
+
+01:52.5–01:53.5 | PAUSE
+Let the side-by-side comparison settle.
+
+01:53.5–02:05.2 | SPEAK
+Side by side, the partial derivatives are clear: f sub x equals two x, and f sub y equals four y. At P, that gives two and four; the surface rises twice as quickly in y as in x.
+
+SCENE 4 — THE GRADIENT AND STEEPEST INCREASE
+
+02:05.2–02:15.0 | SPEAK
+The coordinate rates, two and four, are placed head to tail. Together they form the gradient at P: two, four, in the input plane.
+
+02:15.0–02:23.0 | SPEAK
+For a unit direction at angle theta, the directional derivative is two cosine theta plus four sine theta.
+
+02:23.0–02:32.5 | SPEAK
+As the arrow turns, the meter tracks the rate. The largest value appears when the arrow aligns with the gradient.
+
+02:32.5–02:44.9 | SPEAK
+That unit direction is one over square root of five in x and two over square root of five in y. The maximum rate is two root five, about four point four seven.
+
+02:44.9–02:50.1 | SPEAK
+Amber marks the input arrow; cyan traces its path up the bowl.
+
+02:50.1–02:54.6 | SPEAK
+Along x, the rate is two; along y, it is four.
+
+02:54.6–02:58.8 | SPEAK
+Moving in the gradient direction gives the steepest rise.
+
+02:58.8–03:05.8 | SILENT HOLD
+Let the point continue uphill and the height change.
+
+03:05.8–03:09.8 | SPEAK
+No unit direction can exceed the gradient’s magnitude.
+
+03:09.8–03:14.6 | PAUSE
+Let the inequality hold before the contour scene.
+
+SCENE 5 — CONTOURS AND PERPENDICULARITY
+
+03:14.6–03:22.2 | SPEAK
+The bowl now turns into a top-down map. A contour collects inputs at one height.
+
+03:22.2–03:28.1 | SPEAK
+Here, x squared plus two y squared equals c, so the level curves are ellipses.
+
+03:28.1–03:32.4 | SPEAK
+P, one, one, lies on level three.
+
+03:32.4–03:37.0 | SPEAK
+The tangent runs along the curve; the gradient points across it.
+
+03:37.0–03:49.9 | SPEAK
+At P, their dot product is zero. As the point circles the level-three ellipse, its height stays at three while the gradient and tangent rotate together.
+
+03:49.9–03:52.9 | PAUSE
+Let the change in direction read visually.
+
+03:52.9–04:03.2 | SPEAK
+Now the point steps outward along the gradient. It crosses contours, and the readout rises from three to about five point three eight.
+
+04:03.7–04:08.7 | SPEAK
+Along the contour, height stays fixed. Across it, height rises.
+
+04:08.7–04:11.7 | PAUSE
+Hold before the conclusion.
+
+SCENE 6 — PUT THE IDEAS TOGETHER
+
+04:11.7–04:20.2 | SPEAK
+The surface and contour map now share the screen. At P, the gradient is two, four.
+
+04:20.2–04:26.5 | SPEAK
+The x step changes height at rate two; the y step, at rate four.
+
+04:26.5–04:29.3 | PAUSE
+Let the formula and synchronized views appear.
+
+04:29.3–04:41.5 | SPEAK
+In general, the gradient is two x, four y. At P, it is two, four. Both views follow its unit direction uphill, and the height readout rises to about six point four six.
+
+04:41.5–04:47.0 | SPEAK
+The maximum rate is two root five, the length of the gradient.
+
+04:47.0–04:57.4 | SPEAK
+The partial derivatives give the coordinate rates. The gradient combines them, points most steeply uphill, and meets the contours at a right angle.
